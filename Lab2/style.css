@@ -351,3 +351,6 @@ body {
 .h-150 { height: 150px !important; }
 .h-300 { height: 300px !important; }
 .h-450 { height: 450px !important; }
+/* Задание 2: переключение страниц/разрешений/сетки реализовано
+     на чистом CSS через :checked (скрытые input + label).
+     JavaScript в проекте не используется. */
